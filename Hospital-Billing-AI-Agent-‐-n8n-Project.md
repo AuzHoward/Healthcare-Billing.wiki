@@ -1,5 +1,3 @@
-# Hospital Billing AI Agent - n8n Project
-
 ## Project Overview
 
 **Objective**: Build an AI-powered agent to automate hospital billing workflows including patient data processing, medical coding, insurance verification, claim generation, and payment tracking.
